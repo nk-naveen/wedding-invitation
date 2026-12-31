@@ -13,8 +13,11 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b98d3e' d='M16 28C6 20 3 15 3 10a6.5 6.5 0 0 1 13-1.5A6.5 6.5 0 0 1 29 10c0 5-3 10-13 18Z'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Alex+Brush&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Upright:wght@500;600&family=Italiana&family=Jost:ital,wght@0,400;0,500;1,400&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="themes.css">
+  <script src="config.js"></script>
+  <script src="themes.js"></script>
 </head>
 <body>
   <div class="cover" id="cover" hidden>
@@ -28,8 +31,10 @@
   <!-- data-enter names the animation an element plays when its slide opens, in page order. -->
   <main class="deck" id="deck">
     <section class="slide hero" tabindex="-1">
-      <div class="floral floral--top-left"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--bottom-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--top-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--top-right"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-right"><img data-art="corner" alt=""></div>
       <div class="slide__body">
         <div class="slide__content">
           <p class="eyebrow" data-text="opening" data-enter="rise"></p>
@@ -65,11 +70,11 @@
                 <span class="photo__file"></span>
               </div>
             </div>
-            <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+            <div class="floral floral--bottom-left"><img data-art="corner" alt=""></div>
           </div>
           <div class="story__text">
             <h2 data-text="story.heading" data-enter="write"></h2>
-            <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+            <img class="divider" data-art="divider" alt="" data-enter="unfold">
             <div id="story-paragraphs"></div>
           </div>
         </div>
@@ -80,19 +85,21 @@
       <div class="slide__body">
         <div class="slide__content">
           <h2 data-text="eventsHeading" data-enter="write"></h2>
-          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <img class="divider" data-art="divider" alt="" data-enter="unfold">
           <div class="cards" id="events"></div>
         </div>
       </div>
     </section>
 
     <section class="slide venue" id="venue" tabindex="-1">
-      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--top-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--top-right"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-right"><img data-art="corner" alt=""></div>
       <div class="slide__body">
         <div class="slide__content">
           <h2 data-text="venue.heading" data-enter="write"></h2>
-          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <img class="divider" data-art="divider" alt="" data-enter="unfold">
           <p class="venue__name" data-text="venue.name" data-enter="rise"></p>
           <p class="venue__address" data-text="venue.address" data-enter="rise"></p>
           <a class="directions" id="venue-link" target="_blank" rel="noopener">
@@ -107,7 +114,7 @@
       <div class="slide__body">
         <div class="slide__content">
           <h2 data-text="gallery.heading" data-enter="write"></h2>
-          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <img class="divider" data-art="divider" alt="" data-enter="unfold">
           <div class="gallery" id="gallery-photos" data-enter="rise"></div>
           <div class="gallery__controls" id="gallery-controls" data-enter="rise">
             <button class="arrow" id="photo-previous" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
@@ -119,12 +126,14 @@
     </section>
 
     <section class="slide rsvp" id="rsvp" tabindex="-1">
-      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--top-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--top-right"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-right"><img data-art="corner" alt=""></div>
       <div class="slide__body">
         <div class="slide__content">
           <h2 data-text="rsvp.heading" data-enter="write"></h2>
-          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <img class="divider" data-art="divider" alt="" data-enter="unfold">
           <p data-text="rsvp.message" data-enter="rise"></p>
           <p class="rsvp__deadline" id="reply-by" data-enter="rise"></p>
           <div class="actions" data-enter="rise">
@@ -184,17 +193,17 @@
   <!-- Both doors show this same full-width artwork, each revealing its own half. -->
   <template id="door-template">
     <div class="door__art">
-      <div class="floral floral--top-left"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
-      <div class="floral floral--bottom-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--top-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--top-right"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-left"><img data-art="corner" alt=""></div>
+      <div class="floral floral--bottom-right"><img data-art="corner" alt=""></div>
       <div class="medallion">
         <div class="plate">
           <span class="plate__heading"></span>
           <span class="monogram"></span>
           <span class="plate__hint"></span>
         </div>
-        <img class="medallion__wreath" src="assets/floral-wreath.svg" alt="">
+        <img class="medallion__wreath" data-art="medallion" alt="">
       </div>
     </div>
   </template>
@@ -217,7 +226,7 @@
     <div class="photo">
       <img class="photo__image" fetchpriority="low" alt="">
       <div class="photo__placeholder">
-        <img class="divider" src="assets/floral-divider.svg" alt="">
+        <img class="divider" data-art="divider" alt="">
         <span class="photo__hint">Your photo here</span>
         <span class="photo__file"></span>
       </div>
@@ -225,7 +234,6 @@
   </template>
 
   <script src="assets/qrcode.js"></script>
-  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

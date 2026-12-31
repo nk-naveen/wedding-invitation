@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a Design</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 1.25rem 1rem 2rem;
+      background: #f4f1ec;
+      color: #40392f;
+      font: 500 1.125rem/1.35 "Cormorant Garamond", Georgia, serif;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font: 400 2.75rem/1.2 "Great Vibes", cursive;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.375rem;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    code {
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.3rem;
+      background: #e6e0d5;
+      font: 0.875rem/1.5 Consolas, Menlo, monospace;
+    }
+
+    a {
+      color: inherit;
+      text-underline-offset: 0.2em;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem 1.25rem;
+      margin-top: 1.25rem;
+    }
+
+    article {
+      display: grid;
+      justify-items: center;
+      align-content: start;
+      gap: 0.4rem;
+      width: 15.125rem;
+    }
+
+    article p {
+      min-height: 2.7em;
+    }
+
+    .phone {
+      width: 15.125rem;
+      height: 25.75rem;
+      overflow: hidden;
+      border-radius: 1rem;
+      box-shadow: 0 0.75rem 2rem rgb(60 50 40 / 25%);
+    }
+
+    .is-current .phone {
+      outline: 3px solid #b98d3e;
+      outline-offset: 4px;
+    }
+
+    .is-current h2::after {
+      content: " (in use)";
+      color: #84632a;
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    iframe {
+      width: 390px;
+      height: 664px;
+      border: 0;
+      scale: 0.6205;
+      transform-origin: 0 0;
+    }
+
+    /* On phones, a finger on a preview should scroll this page instead. */
+    @media (hover: none) {
+      iframe {
+        pointer-events: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Choose a Design</h1>
+  <p>Try them here or open one full screen. To use a design, put its line in config.js.</p>
+
+  <main>
+    <article data-design="gold">
+      <h2>Ivory &amp; Gold</h2>
+      <p>Classic and soft. Doors slide apart.</p>
+      <div class="phone"><iframe src="index.html?theme=gold" title="Ivory and Gold preview"></iframe></div>
+      <a href="index.html?theme=gold" target="_blank">Open full screen</a>
+      <code>theme: "gold",</code>
+    </article>
+
+    <article data-design="royal">
+      <h2>Royal Maroon</h2>
+      <p>Mandalas and marigolds. Palace doors swing open.</p>
+      <div class="phone"><iframe src="index.html?theme=royal" title="Royal Maroon preview"></iframe></div>
+      <a href="index.html?theme=royal" target="_blank">Open full screen</a>
+      <code>theme: "royal",</code>
+    </article>
+
+    <article data-design="rose">
+      <h2>Rose Garden</h2>
+      <p>Blush roses and petals. Curtains draw back.</p>
+      <div class="phone"><iframe src="index.html?theme=rose" title="Rose Garden preview"></iframe></div>
+      <a href="index.html?theme=rose" target="_blank">Open full screen</a>
+      <code>theme: "rose",</code>
+    </article>
+
+    <article data-design="midnight">
+      <h2>Midnight Stars</h2>
+      <p>Moon and stars. A ring of moons opens up.</p>
+      <div class="phone"><iframe src="index.html?theme=midnight" title="Midnight Stars preview"></iframe></div>
+      <a href="index.html?theme=midnight" target="_blank">Open full screen</a>
+      <code>theme: "midnight",</code>
+    </article>
+
+    <article data-design="green">
+      <h2>Garden Green</h2>
+      <p>Fresh and modern. A ribbon parts up and down.</p>
+      <div class="phone"><iframe src="index.html?theme=green" title="Garden Green preview"></iframe></div>
+      <a href="index.html?theme=green" target="_blank">Open full screen</a>
+      <code>theme: "green",</code>
+    </article>
+  </main>
+
+  <script src="config.js"></script>
+  <script>
+    document.querySelector(`[data-design="${INVITATION.theme}"]`)?.classList.add("is-current");
+  </script>
+</body>
+</html>

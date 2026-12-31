@@ -1,0 +1,932 @@
+/*
+  Every design except "gold", which is in styles.css. Each one starts with its
+  colours and fonts, followed by its own shapes and layout.
+*/
+
+/* ---------- Royal Maroon ---------- */
+
+[data-theme="royal"] {
+  --page: #5e1020;
+  --paper: #6d1628;
+  --tint: #500b19;
+  --line: #d8ae5c;
+  --accent: #f3d38c;
+  --accent-hover: #ffe9b8;
+  --ink: #f9ecd8;
+  --plate: #4a0916;
+  --pager: rgb(64 8 20 / 88%);
+  --display: "Cinzel Decorative", "Palatino Linotype", Georgia, serif;
+  --name-scale: 0.7;
+  --name-fit: 0.74;
+  --heading-scale: 0.6;
+  --floral: min(56vw, 31svh);
+  --swags: 3;
+  --garland: calc(100vw / var(--swags) * 0.4533);
+  --foil: linear-gradient(100deg, #dcae55, #fff0c4 42%, #ebc678 68%, #c99a45);
+  --arch-shape: polygon(100% 100%, 100% 53.5%, 95% 51.2%, 96.6% 49.3%, 98% 47.4%, 98.8% 45.5%, 98.8% 43.7%, 98.1% 42%, 96.7% 40.3%, 94.8% 38.7%, 92.5% 37.2%, 93.3% 35%, 93.9% 33%, 94% 31.1%, 93.4% 29.4%, 92.2% 28%, 90.3% 26.7%, 88% 25.6%, 85.3% 24.6%, 85.3% 22.6%, 85% 20.6%, 84.4% 19%, 83.3% 17.6%, 81.6% 16.6%, 79.5% 15.8%, 77% 15.4%, 74.3% 15%, 73.3% 13.3%, 72.2% 11.7%, 71% 10.4%, 69.4% 9.5%, 67.5% 9%, 65.4% 8.9%, 63% 9.1%, 60.5% 9.4%, 58.2% 9%, 56.1% 8.1%, 54.2% 6.7%, 52.6% 4.9%, 51.2% 2.7%, 50% 0%, 48.8% 2.7%, 47.4% 4.9%, 45.8% 6.7%, 43.9% 8.1%, 41.8% 9%, 39.5% 9.4%, 37% 9.1%, 34.6% 8.9%, 32.5% 9%, 30.6% 9.5%, 29% 10.4%, 27.8% 11.7%, 26.7% 13.3%, 25.7% 15%, 23% 15.4%, 20.5% 15.8%, 18.4% 16.6%, 16.7% 17.6%, 15.6% 19%, 15% 20.6%, 14.7% 22.6%, 14.7% 24.6%, 12% 25.6%, 9.7% 26.7%, 7.8% 28%, 6.6% 29.4%, 6% 31.1%, 6.1% 33%, 6.7% 35%, 7.5% 37.2%, 5.2% 38.7%, 3.3% 40.3%, 1.9% 42%, 1.2% 43.7%, 1.2% 45.5%, 2% 47.4%, 3.4% 49.3%, 5% 51.2%, 0% 53.5%, 0% 100%);
+}
+
+[data-theme="royal"] .slide {
+  background: url("assets/royal/pattern.svg") 50% 0 / 60px, radial-gradient(circle at 50% 45%, var(--paper), var(--page) 75%);
+}
+
+[data-theme="royal"] .slide::before,
+[data-theme="royal"] .door::before {
+  border-image: url("assets/royal/frame.svg") 40 / 2.5rem;
+  outline: none;
+}
+
+[data-theme="royal"] .floral {
+  transform-origin: 50% 50%;
+}
+
+[data-theme="royal"] .floral--top-right {
+  translate: 50% -50%;
+}
+
+[data-theme="royal"] .floral--bottom-left {
+  translate: -50% 50%;
+}
+
+[data-theme="royal"] .floral--bottom-right {
+  translate: 50% 50%;
+}
+
+[data-theme="royal"] .floral--top-left,
+[data-theme="royal"] :is(.door, .rsvp) .floral--top-right {
+  display: none;
+}
+
+[data-theme="royal"] .hero > .floral--bottom-left,
+[data-theme="royal"] .rsvp > .floral--bottom-right {
+  display: block;
+}
+
+/* The marigold garland hangs in the same place on the doors and the first slide. */
+[data-theme="royal"] .cover::before,
+[data-theme="royal"] :is(.hero, .rsvp)::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: var(--garland);
+  background: url("assets/royal/garland.svg") 0 0 / calc(100% / var(--swags)) 100%;
+  filter: drop-shadow(0 0.3rem 0.35rem rgb(0 0 0 / 35%));
+  pointer-events: none;
+}
+
+[data-theme="royal"] :is(.hero, .rsvp) .slide__body {
+  padding-top: calc(var(--garland) - var(--inset));
+}
+
+[data-theme="royal"] .cover {
+  background: #2c0410;
+  perspective: 1300px;
+}
+
+[data-theme="royal"] .door--left {
+  background: url("assets/royal/pattern.svg") 100% 0 / 60px, linear-gradient(to right, #5a0e1e, #7c1c30 60%, #4a0815 calc(100% - 2px), #1c020a calc(100% - 2px));
+  transform-origin: 0 50%;
+}
+
+[data-theme="royal"] .door--right {
+  background: url("assets/royal/pattern.svg") 0 0 / 60px, linear-gradient(to left, #5a0e1e, #7c1c30 60%, #4a0815 calc(100% - 1px), #e2b965 calc(100% - 1px));
+  transform-origin: 100% 50%;
+}
+
+[data-theme="royal"] .cover__light {
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  background: radial-gradient(circle, #fffaf0, #fbdc93 32%, rgb(243 200 110 / 0%) 72%);
+  translate: none;
+  scale: 1;
+  opacity: 0;
+}
+
+[data-theme="royal"] .plate {
+  inset: 22.6%;
+}
+
+[data-theme="royal"] :is(.names > span, .monogram, .closing__names, .slide h2) {
+  background: var(--foil);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+[data-theme="royal"] .button {
+  position: relative;
+  isolation: isolate;
+  background: none;
+  box-shadow: none;
+  color: #4a0916;
+}
+
+[data-theme="royal"] .button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--foil);
+  clip-path: polygon(0.9rem 0, calc(100% - 0.9rem) 0, 100% 50%, calc(100% - 0.9rem) 100%, 0.9rem 100%, 0 50%);
+  transition: filter 0.2s;
+}
+
+[data-theme="royal"] .button:hover::before {
+  filter: brightness(1.12);
+}
+
+[data-theme="royal"] .arch {
+  padding: 0.85rem 0.75rem 0.7rem;
+  border: 0;
+  border-radius: 0;
+  isolation: isolate;
+}
+
+[data-theme="royal"] .arch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/royal/arch.svg") 0 0 / 100% 100%;
+}
+
+[data-theme="royal"] .arch__window {
+  border-radius: 0;
+  background: linear-gradient(#4a0916, #6d1628);
+  clip-path: var(--arch-shape);
+}
+
+[data-theme="royal"] .arch .photo__placeholder {
+  padding-top: 26%;
+}
+
+[data-theme="royal"] .arch .floral {
+  inset: 50% auto auto 50%;
+  z-index: -2;
+  width: 172%;
+  translate: -50% -50%;
+  opacity: 0.55;
+}
+
+[data-theme="royal"] :is(.card, .dialog) {
+  --page: #f7ead0;
+  --paper: #fdf5e3;
+  --line: #b98d3e;
+  --accent: #7d1c2e;
+  --accent-hover: #5e1020;
+  --ink: #4c2c22;
+  color: var(--ink);
+}
+
+[data-theme="royal"] .card {
+  border-image: url("assets/royal/card.svg") 40 fill / 1.75rem;
+  background: none;
+  outline: none;
+}
+
+[data-theme="royal"] .photo {
+  border-color: #f4dfae;
+}
+
+[data-theme="royal"] .edge {
+  inset: 0;
+  z-index: 0;
+  width: auto;
+  background: var(--foil);
+  box-shadow: none;
+}
+
+[data-theme="royal"].animated .cover .floral,
+[data-theme="royal"].animated .medallion__wreath {
+  animation: spin 90s linear infinite;
+}
+
+[data-theme="royal"].animated .is-active .floral {
+  animation: bloom 1.7s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--start) * 0.7) both, spin 90s linear calc(var(--start) * 0.7 + 1.7s) infinite;
+}
+
+[data-theme="royal"].animated .is-active [data-enter="unveil"] {
+  animation-name: come-into-view;
+}
+
+@media (min-width: 48rem) {
+  [data-theme="royal"] {
+    --floral: min(38vw, 64svh, 34rem);
+    --swags: 7;
+  }
+
+  [data-theme="royal"] .arch {
+    padding: 1.1rem 1rem 0.9rem;
+  }
+}
+
+/* ---------- Rose Garden ---------- */
+
+[data-theme="rose"] {
+  --page: #fdf1ef;
+  --paper: #fffafa;
+  --tint: #fbe5e3;
+  --line: #dba39b;
+  --accent: #a23453;
+  --accent-hover: #842843;
+  --ink: #5c3b42;
+  --plate: #fde4e3;
+  --pager: rgb(255 250 250 / 88%);
+  --field-line: #c98f93;
+  --display: "Alex Brush", "Snell Roundhand", "Narrow Segoe Script", cursive;
+  --name-scale: 1.02;
+  --name-fit: 0.88;
+  --fold: clamp(1.8rem, 5vw, 3.75rem);
+  --swags: 3;
+}
+
+[data-theme="rose"] .slide {
+  background:
+    radial-gradient(circle at 8% 12%, rgb(247 196 200 / 55%), transparent min(24rem, 70vw)),
+    radial-gradient(circle at 92% 88%, rgb(250 210 200 / 65%), transparent min(26rem, 75vw)),
+    var(--page);
+}
+
+[data-theme="rose"] .slide::before {
+  border-radius: 1.75rem;
+}
+
+/* Satin curtains under a scalloped pelmet. */
+[data-theme="rose"] .door {
+  background:
+    linear-gradient(rgb(120 40 60 / 22%), transparent 24%, transparent 78%, rgb(120 40 60 / 16%)),
+    repeating-linear-gradient(to right, #eab6bc 0, #fbe2e1 calc(var(--fold) * 0.24), #f6d1d2 calc(var(--fold) * 0.4), #dd9fa8 calc(var(--fold) * 0.56), #f0c3c7 calc(var(--fold) * 0.68), #fdeae8 calc(var(--fold) * 0.84), #eab6bc var(--fold));
+}
+
+[data-theme="rose"] .door--right {
+  transform-origin: 100% 50%;
+}
+
+[data-theme="rose"] .door--left {
+  transform-origin: 0 50%;
+}
+
+[data-theme="rose"] .door::before,
+[data-theme="rose"] .door .floral {
+  display: none;
+}
+
+[data-theme="rose"] .cover::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: min(15svh, 8rem);
+  background:
+    linear-gradient(#c9808d, #e3a4ac) 0 0 / 100% 16% no-repeat,
+    radial-gradient(ellipse 51% 86% at 50% 12%, #fbdedd 0, #f2bfc3 55%, #dd97a2 88%, #b9677a 95%, #e7c07d 95.5%, #e7c07d 98.5%, transparent 99%) 0 0 / calc(100% / var(--swags)) 100%;
+  filter: drop-shadow(0 0.35rem 0.5rem rgb(120 40 60 / 30%));
+}
+
+[data-theme="rose"] .cover__light {
+  display: none;
+}
+
+[data-theme="rose"] .plate {
+  box-shadow: 0 0.75rem 2.5rem rgb(120 40 60 / 30%);
+}
+
+[data-theme="rose"] .button {
+  border-radius: 3rem;
+  background: linear-gradient(120deg, #bb4a68, #a23453 60%);
+  box-shadow: 0 0.6rem 1.4rem rgb(162 52 83 / 30%);
+}
+
+[data-theme="rose"] .button:hover {
+  background: var(--accent-hover);
+}
+
+[data-theme="rose"] .arch {
+  width: min(17rem, 48vw, 24svh);
+  margin-block: 0.5rem;
+  padding: 0.45rem;
+  border-radius: 50%;
+}
+
+[data-theme="rose"] .arch__window {
+  aspect-ratio: 5 / 6;
+}
+
+[data-theme="rose"] .arch::after {
+  content: "";
+  position: absolute;
+  top: -7%;
+  right: -15%;
+  width: 52%;
+  aspect-ratio: 1;
+  background: url("assets/rose/corner.svg") 0 0 / contain;
+  transform: scaleX(-1);
+}
+
+[data-theme="rose"] .arch .floral {
+  bottom: -7%;
+  left: -17%;
+  width: 60%;
+}
+
+[data-theme="rose"] .card {
+  border: 0;
+  border-radius: 1.75rem;
+  box-shadow: 0 0.9rem 2.4rem rgb(162 52 83 / 14%);
+}
+
+[data-theme="rose"] .photo {
+  border-radius: 1rem;
+}
+
+[data-theme="rose"] :is(.qr, .dialog) {
+  border-radius: 1rem;
+}
+
+[data-theme="rose"] .qr {
+  overflow: hidden;
+}
+
+[data-theme="rose"] .field input:not([type="radio"]),
+[data-theme="rose"] .field textarea {
+  border-radius: 0.6rem;
+}
+
+[data-theme="rose"] .names__and {
+  color: #c8768a;
+}
+
+[data-theme="rose"] .edge {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  [data-theme="rose"] {
+    --floral: min(25vw, 44svh, 25rem);
+    --name-fit: 0.78;
+    --swags: 7;
+  }
+
+  [data-theme="rose"] :is(.hero, .rsvp) > .floral {
+    display: block;
+  }
+
+  [data-theme="rose"] .arch {
+    width: min(20rem, 34vw, 50svh);
+  }
+}
+
+/* ---------- Midnight Stars ---------- */
+
+[data-theme="midnight"] {
+  --page: #0e1734;
+  --paper: #17244f;
+  --tint: #0a1128;
+  --line: #c8a968;
+  --accent: #f2dca3;
+  --accent-hover: #fff3cf;
+  --ink: #e9e7df;
+  --plate: #0c1430;
+  --pager: rgb(12 19 46 / 88%);
+  --field: #0c1430;
+  --field-line: #a58f5f;
+  --display: "Italiana", Didot, "Bodoni MT", "Palatino Linotype", serif;
+  --name-scale: 0.92;
+  --name-fit: 0.84;
+  --heading-scale: 0.84;
+  --foil: linear-gradient(100deg, #d9b666, #fff4d2 45%, #e8cb86 75%, #cfa95a);
+  color-scheme: dark;
+}
+
+[data-theme="midnight"] :is(.slide, .cover) {
+  background: radial-gradient(ellipse 90% 60% at 50% 108%, #2c3f80, transparent), linear-gradient(#0a1026, #14204a);
+}
+
+[data-theme="midnight"] .slide {
+  isolation: isolate;
+}
+
+[data-theme="midnight"] .slide::before {
+  border-image: url("assets/midnight/frame.svg") 40 / 2.25rem;
+  outline: none;
+}
+
+/* Stars fade out towards the middle so they never look like dots in the text. */
+[data-theme="midnight"] :is(.slide, .cover)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/midnight/sky.svg"), url("assets/midnight/sky.svg") 130px 210px / 330px;
+  mask-image: radial-gradient(ellipse 62% 60%, rgb(0 0 0 / 12%) 55%, #000);
+}
+
+/* The ring of moons from the cover stays faintly behind the names. */
+[data-theme="midnight"] .hero > .floral--top-right {
+  --turn: -90deg;
+  inset: 47% auto auto 50%;
+  display: block;
+  width: min(118vw, 96svh);
+  aspect-ratio: 1;
+  background: url("assets/midnight/medallion.svg") 0 0 / contain;
+  transform-origin: 50% 50%;
+  translate: -50% -50%;
+  opacity: 0.14;
+}
+
+[data-theme="midnight"] .hero > .floral--top-right img,
+[data-theme="midnight"] .arch .floral,
+[data-theme="midnight"] .door::before,
+[data-theme="midnight"] .cover__light {
+  display: none;
+}
+
+[data-theme="midnight"] .door {
+  background: none;
+}
+
+[data-theme="midnight"] .is-opening .door {
+  box-shadow: none;
+}
+
+[data-theme="midnight"].animated .cover.is-opening {
+  z-index: -1;
+}
+
+[data-theme="midnight"] .plate {
+  inset: 21.6%;
+  background: radial-gradient(circle at 50% 25%, #22336b, var(--plate));
+  box-shadow: 0 0 2.5rem rgb(240 210 140 / 28%);
+}
+
+[data-theme="midnight"] .plate::before {
+  content: "";
+  width: 24%;
+  aspect-ratio: 1;
+  margin-bottom: -0.2rem;
+  background: url("assets/midnight/moon.svg") 0 0 / contain;
+}
+
+[data-theme="midnight"] .plate .monogram {
+  font-size: clamp(2rem, min(11.5vw, 7svh), 3.75rem);
+}
+
+[data-theme="midnight"] :is(.names > span, .monogram, .closing__names) {
+  background: var(--foil);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+[data-theme="midnight"] .button {
+  border: 1px solid var(--accent);
+  background: rgb(242 220 163 / 8%);
+  box-shadow: 0 0 1.5rem rgb(240 210 140 / 16%);
+  color: var(--accent);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+[data-theme="midnight"] .button:hover {
+  background: var(--accent);
+  color: var(--page);
+}
+
+/* The couple's photo becomes a full moon inside the ring of phases. */
+[data-theme="midnight"] .arch {
+  --size: min(11rem, 40vw, 21svh);
+  width: var(--size);
+  margin: calc(var(--size) * 0.37);
+  padding: 0.3rem;
+  border-radius: 50%;
+  box-shadow: 0 0 3rem rgb(245 220 160 / 38%);
+}
+
+[data-theme="midnight"] .arch__window {
+  aspect-ratio: 1;
+  background: linear-gradient(#22336b, var(--plate));
+}
+
+[data-theme="midnight"] .arch::before {
+  content: "";
+  position: absolute;
+  inset: -38%;
+  background: url("assets/midnight/medallion.svg") 0 0 / contain;
+}
+
+[data-theme="midnight"] .arch .monogram {
+  font-size: clamp(1.5rem, 4.5svh, 3rem);
+}
+
+[data-theme="midnight"] .story .slide__content {
+  gap: calc(var(--space) * 0.75);
+}
+
+[data-theme="midnight"] .card {
+  position: relative;
+  background: linear-gradient(rgb(60 82 150 / 32%), rgb(20 32 74 / 55%));
+}
+
+[data-theme="midnight"] .card::before {
+  content: "";
+  position: absolute;
+  top: -0.8rem;
+  left: calc(50% - 0.8rem);
+  width: 1.6rem;
+  aspect-ratio: 1;
+  background: url("assets/midnight/particle.svg") 0 0 / contain;
+}
+
+[data-theme="midnight"] .photo {
+  border-color: #f3ead2;
+  box-shadow: 0 0.75rem 2.5rem rgb(0 0 0 / 50%);
+}
+
+[data-theme="midnight"] .dialog {
+  background: #131e44;
+}
+
+[data-theme="midnight"] .dialog::backdrop {
+  background: rgb(4 8 22 / 75%);
+}
+
+[data-theme="midnight"] .edge {
+  inset: 50% auto auto 50%;
+  width: 0;
+  border: 2px solid #f0d695;
+  border-radius: 50%;
+  background: none;
+  box-shadow: 0 0 2.5rem 0.25rem rgb(240 210 140 / 60%), inset 0 0 2.5rem rgb(240 210 140 / 45%);
+  translate: -50% -50%;
+}
+
+/* These stars twinkle where they are, kept clear of the text in the middle. */
+[data-theme="midnight"] .particles {
+  mask-image: radial-gradient(ellipse 62% 60%, transparent 58%, #000);
+}
+
+[data-theme="midnight"] .particle {
+  top: calc(var(--y) * 1%);
+  animation: glimmer calc(var(--time) * 0.35s) ease-in-out calc(var(--delay) * -1s) infinite alternate;
+}
+
+[data-theme="midnight"] .particles::after {
+  content: "";
+  position: absolute;
+  top: 8%;
+  left: 88%;
+  width: 8rem;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(to right, #fff8e0, transparent);
+  rotate: -28deg;
+  opacity: 0;
+  animation: shooting-star 9s ease-out 3s infinite;
+}
+
+[data-theme="midnight"].animated .cover .floral,
+[data-theme="midnight"].animated .is-active::after {
+  animation: twinkle 3.5s ease-in-out infinite alternate;
+}
+
+[data-theme="midnight"].animated .is-active .floral {
+  animation: come-into-view 2s ease-out calc(var(--start) * 0.7) both;
+}
+
+[data-theme="midnight"].animated .medallion__wreath,
+[data-theme="midnight"].animated .is-active .arch::before {
+  animation: spin 120s linear infinite;
+}
+
+[data-theme="midnight"].animated .is-active .floral--top-right {
+  animation: come-into-view 2s ease-out calc(var(--start) * 0.7) both, spin 160s linear infinite;
+}
+
+[data-theme="midnight"].animated .pager {
+  animation: come-into-view 1s ease-out 2s both;
+}
+
+@media (min-width: 48rem) {
+  [data-theme="midnight"] {
+    --floral: min(28vw, 48svh, 26rem);
+  }
+
+  [data-theme="midnight"] .arch {
+    --size: min(15rem, 22vw, 37svh);
+  }
+
+  [data-theme="midnight"] .story .slide__content:has(.arch:not([hidden])) {
+    gap: clamp(1.5rem, 5vw, 5rem);
+  }
+}
+
+/* ---------- Garden Green ---------- */
+
+[data-theme="green"] {
+  --page: #f7f8f3;
+  --paper: #fff;
+  --tint: #e9efe2;
+  --line: #aebf9e;
+  --accent: #3e5f3f;
+  --accent-hover: #2c482e;
+  --ink: #3c463a;
+  --plate: #edf2e6;
+  --pager: rgb(255 255 255 / 96%);
+  --field-line: #93a786;
+  --display: "Cormorant Upright", "Palatino Linotype", Georgia, serif;
+  --body: Jost, "Segoe UI", system-ui, sans-serif;
+  --name-scale: 1.02;
+  --name-fit: 0.82;
+  --heading-scale: 0.95;
+  --floral: min(46vw, 25svh);
+}
+
+[data-theme="green"] body {
+  font-weight: 400;
+  font-size-adjust: 0.43;
+}
+
+[data-theme="green"] :is(h1, h2, h3, .monogram, .closing__names, .date__day) {
+  font-family: var(--display);
+  font-size-adjust: none;
+}
+
+[data-theme="green"] :is(.eyebrow, .date, .hero__place, .card__date, .card__venue, .venue__name, .rsvp__deadline, .gallery__controls, .photo__hint, .plate__heading, .field, .button) {
+  font-weight: 500;
+}
+
+[data-theme="green"] :is(.text-link, .hero__message, .closing, .card__note, .plate__hint, .cover__animate) {
+  font-style: normal;
+}
+
+[data-theme="green"] .slide::before {
+  display: none;
+}
+
+[data-theme="green"] .slide__body {
+  inset: 0;
+  padding-inline: clamp(1.75rem, 7vw, 6rem);
+}
+
+/* The first and last slides are laid out like a magazine, with the leaves on the right. */
+[data-theme="green"] :is(.hero, .rsvp) > .floral {
+  display: none;
+}
+
+[data-theme="green"] :is(.hero, .rsvp) > :is(.floral--top-right, .floral--bottom-right) {
+  display: block;
+}
+
+[data-theme="green"] :is(.hero, .rsvp) .slide__content {
+  text-align: left;
+}
+
+[data-theme="green"] :is(.hero, .rsvp) :is(h2, .divider, .closing__names, .hero__message, .date) {
+  margin-inline: 0 auto;
+}
+
+[data-theme="green"] :is(.hero, .rsvp) .actions {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+[data-theme="green"] .hero .actions .text-link {
+  padding-inline: 0;
+}
+
+[data-theme="green"] .eyebrow {
+  max-width: 13rem;
+}
+
+[data-theme="green"] .names {
+  flex-flow: row wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  column-gap: 0.22em;
+  font-weight: 500;
+}
+
+[data-theme="green"] .names > span:first-child {
+  width: 100%;
+}
+
+[data-theme="green"] .names__and {
+  color: #7f9a74;
+  font-size: 0.75em;
+}
+
+[data-theme="green"] .date {
+  grid-template: "day weekday" 1fr "day month" 1fr / auto auto;
+  align-items: end;
+  row-gap: 0.15rem;
+}
+
+[data-theme="green"] #wedding-month {
+  align-self: start;
+}
+
+[data-theme="green"] .date__day {
+  grid-area: day;
+  align-self: center;
+  margin: 0 1rem 0 0;
+  padding: 0 1rem 0 0;
+  border-left: 0;
+  font-size: clamp(3rem, 9svh, 4.5rem);
+  line-height: 1;
+}
+
+/* A gift wrapped with a green ribbon, which lifts apart above and below. */
+[data-theme="green"] .door {
+  inset-inline: 0;
+  width: 100%;
+  height: 50%;
+}
+
+[data-theme="green"] .door--left {
+  bottom: auto;
+  background: linear-gradient(#fff, #eff3ea);
+}
+
+[data-theme="green"] .door--right {
+  top: auto;
+  background: linear-gradient(#eff3ea, #fff);
+}
+
+[data-theme="green"] .door::before {
+  inset: auto 0 0;
+  height: clamp(1.5rem, 4.5svh, 2.5rem);
+  border: 0;
+  outline: none;
+  background: linear-gradient(#33513a, #4d7050 14%, #456848);
+}
+
+[data-theme="green"] .door--right::before {
+  inset: 0 0 auto;
+  background: linear-gradient(#456848, #4d7050 86%, #33513a);
+}
+
+[data-theme="green"] .door__art {
+  inset: 0 0 auto;
+  width: 100%;
+  height: 200%;
+}
+
+[data-theme="green"] .door--right .door__art {
+  inset: auto 0 0;
+}
+
+[data-theme="green"] .cover__light {
+  inset: 50% 0 auto;
+  width: 100%;
+  height: max(70vh, 30rem);
+  background: linear-gradient(transparent, rgb(226 240 210 / 80%) 38%, #fff 50%, rgb(226 240 210 / 80%) 62%, transparent);
+  translate: 0 -50%;
+  scale: 0 0.025;
+}
+
+[data-theme="green"] .button {
+  border-radius: 2px;
+  box-shadow: none;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+}
+
+[data-theme="green"] .arch {
+  padding: 0;
+  border: 0;
+  border-radius: 46% 0 / 35% 0;
+}
+
+[data-theme="green"] .cards {
+  gap: 0 3rem;
+}
+
+/* Events read as a timeline instead of boxed cards. */
+[data-theme="green"] .card {
+  position: relative;
+  border: 0;
+  border-left: 2px solid var(--line);
+  outline: none;
+  background: none;
+  text-align: left;
+}
+
+[data-theme="green"] .card::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--space) * 0.9 + 0.7rem);
+  left: calc(-0.45rem - 1px);
+  width: 0.9rem;
+  aspect-ratio: 1;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--tint);
+}
+
+[data-theme="green"] .card__when {
+  justify-content: flex-start;
+}
+
+[data-theme="green"] .card .text-link {
+  padding-inline: 0;
+}
+
+[data-theme="green"] .photo {
+  border-width: 0.35rem;
+}
+
+[data-theme="green"] .pager__dot::before {
+  border-radius: 50%;
+}
+
+[data-theme="green"] .edge {
+  inset: calc(50% - 1px) 0 auto;
+  width: auto;
+  height: 2px;
+  background: linear-gradient(to right, #c9d8b8, #5f7f59, #c9d8b8);
+  box-shadow: 0 0 1.5rem 0.25rem rgb(120 150 110 / 45%);
+}
+
+@media (min-width: 48rem) {
+  [data-theme="green"] {
+    --name-scale: 1.15;
+    --floral: min(34vw, 49svh, 30rem);
+  }
+
+  [data-theme="green"] .names {
+    max-width: calc(100% - var(--floral) * 0.7);
+  }
+
+  [data-theme="green"] .names > span:first-child {
+    width: auto;
+  }
+
+  [data-theme="green"] .eyebrow {
+    max-width: none;
+  }
+
+  [data-theme="green"] .hero .actions {
+    align-items: center;
+  }
+
+  [data-theme="green"] .card__when {
+    align-items: flex-start;
+  }
+
+  [data-theme="green"] .story__text {
+    text-align: left;
+  }
+
+  [data-theme="green"] .story__text :is(h2, .divider) {
+    margin-inline: 0 auto;
+  }
+}
+
+/* ---------- Movement used by the designs above ---------- */
+
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes come-into-view {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes twinkle {
+  to {
+    opacity: 0.35;
+  }
+}
+
+@keyframes glimmer {
+  from {
+    opacity: 0;
+    scale: 0.3;
+  }
+
+  to {
+    opacity: 0.95;
+  }
+}
+
+@keyframes shooting-star {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+
+  2% {
+    opacity: 1;
+  }
+
+  11%,
+  100% {
+    opacity: 0;
+    translate: -65vw 34vw;
+  }
+}

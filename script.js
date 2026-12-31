@@ -3,6 +3,7 @@
   const byId = (id) => document.getElementById(id);
   const isAnimated = () => root.classList.contains("animated");
   const allFinished = (animations) => Promise.all(animations.map(({ finished }) => finished));
+  const theme = THEMES[root.dataset.theme];
   const initials = (names) => names.map((name) => name[0]).join(" & ");
 
   const setText = (element, text) => {
@@ -31,6 +32,39 @@
     image.addEventListener("error", () => frame.classList.add("is-missing"));
     image.alt = alt;
     image.src = file;
+  };
+
+  // Fills in this design's artwork, including inside templates, and scatters its petals or stars.
+  const applyTheme = () => {
+    const folder = `assets/${root.dataset.theme}`;
+    [document, ...[...document.querySelectorAll("template")].map(({ content }) => content)].forEach((part) => {
+      part.querySelectorAll("[data-art]").forEach((image) => {
+        image.src = `${folder}/${image.dataset.art}.svg`;
+      });
+    });
+    document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--page").trim();
+
+    const between = (low, high) => low + Math.random() * (high - low);
+    const layer = document.createElement("div");
+    layer.className = "particles";
+    for (let i = 0; i < theme.particles; i++) {
+      const particle = new Image();
+      particle.className = "particle";
+      particle.alt = "";
+      particle.src = `${folder}/particle.svg`;
+      const values = {
+        x: ((i + Math.random()) * 100) / theme.particles,
+        y: between(2, 96),
+        size: between(0.6, 1.15),
+        time: between(11, 19),
+        delay: between(0, 19),
+        drift: between(-14, 14),
+        spin: between(-540, 540),
+      };
+      Object.entries(values).forEach(([name, value]) => particle.style.setProperty(`--${name}`, value.toFixed(2)));
+      layer.append(particle);
+    }
+    document.body.append(layer);
   };
 
   const renderHero = ({ names, date }) => {
@@ -179,25 +213,15 @@
     let current = -1;
     let moving = false;
 
-    // Going forward, the new slide opens from the centre. Going back, the current one closes again.
+    // Going forward, the new slide opens on top. Going back, the current one closes again.
     const playChange = (from, to, forward) => {
       if (!isAnimated()) {
         to.classList.add("is-top");
         return [to.animate({ opacity: [0, 1] }, { duration: 400, fill: "both" })];
       }
       const [top, under] = forward ? [to, from] : [from, to];
-      const timing = {
-        duration: 1200,
-        easing: "cubic-bezier(0.76, 0, 0.24, 1)",
-        direction: forward ? "normal" : "reverse",
-        fill: "both",
-      };
       top.classList.add("is-top");
-      return [
-        top.animate({ clipPath: ["inset(0 50%)", "inset(0 0%)"] }, timing),
-        under.animate({ scale: ["1", "1.15"], opacity: ["1", "0.25"] }, timing),
-        ...edges.map((edge, index) => edge.animate({ opacity: [1, 1], translate: ["0", index ? "50vw" : "-50vw"] }, timing)),
-      ];
+      return theme.change({ top, under, edges }, { direction: forward ? "normal" : "reverse" });
     };
 
     const goTo = async (index, start = index > current ? 300 : 0) => {
@@ -362,17 +386,7 @@
       if (!isAnimated()) {
         return [cover.animate({ opacity: [1, 0] }, { duration: 600, fill: "both" })];
       }
-      return [
-        byId("cover-light").animate([
-          { scale: "0.025 0", opacity: 1 },
-          { scale: "0.025 1", opacity: 1, offset: 0.35 },
-          { scale: "1 1", opacity: 0 },
-        ], { duration: 1700, easing: "ease-in-out", fill: "both" }),
-        ...doors.map((door, index) => door.animate(
-          { translate: ["0", index ? "102%" : "-102%"] },
-          { duration: 2000, delay: 500, easing: "cubic-bezier(0.7, 0, 0.2, 1)", fill: "both" },
-        )),
-      ];
+      return theme.open({ cover, doors, light: byId("cover-light"), deck: byId("deck") });
     };
 
     const open = async () => {
@@ -381,9 +395,11 @@
       }
       isOpening = true;
       cover.classList.add("is-opening");
-      startSlides(1250);
-      await allFinished(playOpening());
+      startSlides(theme.start);
+      const animations = playOpening();
+      await allFinished(animations);
       cover.remove();
+      animations.forEach((animation) => animation.cancel());
     };
 
     openWithAnimation.addEventListener("click", () => root.classList.add("animated"));
@@ -497,6 +513,10 @@
   }
 
   try {
+    if (!theme) {
+      throw new Error(`theme is "${INVITATION.theme}". Use ${Object.keys(THEMES).map((name) => `"${name}"`).join(", ")}.`);
+    }
+    applyTheme();
     root.classList.toggle("animated", !matchMedia("(prefers-reduced-motion: reduce)").matches);
     document.querySelectorAll("[data-text]").forEach((element) => {
       setText(element, element.dataset.text.split(".").reduce((value, key) => value?.[key], INVITATION));
