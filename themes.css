@@ -480,6 +480,15 @@
   color: transparent;
 }
 
+[data-theme="midnight"] .countdown::before,
+[data-theme="midnight"] .countdown::after {
+  width: 0.85em;
+  margin-block: 0;
+  background: url("assets/midnight/particle.svg") 0 0 / contain;
+  rotate: none;
+  vertical-align: -0.08em;
+}
+
 [data-theme="midnight"] .button {
   border: 1px solid var(--accent);
   background: rgb(242 220 163 / 8%);
@@ -792,6 +801,22 @@
   letter-spacing: 0.14em;
 }
 
+[data-theme="green"] .countdown {
+  width: fit-content;
+  margin-top: calc(var(--space) * 0.6);
+  padding: 0.2rem 0.9rem;
+  border-radius: 2rem;
+  background: var(--tint);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+}
+
+[data-theme="green"] .countdown::before,
+[data-theme="green"] .countdown::after {
+  display: none;
+}
+
 [data-theme="green"] .arch {
   padding: 0;
   border: 0;
@@ -880,6 +905,12 @@
 
   [data-theme="green"] .story__text :is(h2, .divider) {
     margin-inline: 0 auto;
+  }
+}
+
+@media (max-height: 42rem) {
+  [data-theme="green"] .hero .actions {
+    align-items: center;
   }
 }
 

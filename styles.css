@@ -562,6 +562,26 @@ h3 {
   line-height: 1.15;
 }
 
+/* The days-to-go line, with a small ornament on each side. */
+.countdown {
+  margin-top: calc(var(--space) * 0.35);
+  color: var(--accent);
+  font-size: clamp(1.125rem, 3svh, 1.375rem);
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.countdown::before,
+.countdown::after {
+  content: "";
+  display: inline-block;
+  width: 0.36em;
+  aspect-ratio: 1;
+  margin: 0 0.65em 0.16em;
+  background: var(--line);
+  rotate: 45deg;
+}
+
 .actions {
   display: flex;
   flex-direction: column;
@@ -960,6 +980,15 @@ h3 {
   border: 1px solid var(--line);
 }
 
+/* Short phones: the two buttons sit side by side to make room for the days-to-go line. */
+@media (max-height: 42rem) {
+  .hero .actions {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+  }
+}
+
 @media (min-width: 48rem) {
   :root {
     --floral: min(32vw, 46svh, 26rem);
@@ -1024,6 +1053,15 @@ h3 {
   .card__venue,
   .card__note {
     margin-top: calc(var(--space) * 0.75);
+  }
+}
+
+/* A phone held sideways is very short, so the place and days to go share a line. */
+@media (min-width: 48rem) and (max-height: 30rem) {
+  .hero__place,
+  .countdown {
+    display: inline-block;
+    margin-top: 0;
   }
 }
 

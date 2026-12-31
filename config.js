@@ -21,6 +21,15 @@ const INVITATION = {
   date: "2027-05-17",
   place: "Belagavi, Karnataka",
 
+  // The line under the place. {days} becomes the number of days left, and the
+  // line disappears after the wedding. Change show to false to hide it.
+  countdown: {
+    show: true,
+    text: "{days} days to go",
+    oneDay: "Just one day to go",
+    today: "Today is the day",
+  },
+
   // The closed doors guests see first. Change show to false to skip them.
   // If a guest's device is set to limit motion, slides fade softly instead and
   // the cover offers an extra "Open with animation" button.

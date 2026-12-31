@@ -77,6 +77,23 @@
     byId("closing-names").textContent = names.join(" & ");
   };
 
+  const renderCountdown = ({ date, countdown: {
+    show = true,
+    text = "{days} days to go",
+    oneDay = "Just one day to go",
+    today = "Today is the day",
+  } = {} }) => {
+    const update = () => {
+      const now = new Date();
+      const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const days = Math.round((parseDate(date) - midnight) / 86400000);
+      setText(byId("countdown"), show && (days > 1 ? text.replace("{days}", days) : [today, oneDay][days]));
+    };
+    update();
+    // Phones keep tabs open for days, so the number is refreshed whenever a guest comes back.
+    document.addEventListener("visibilitychange", update);
+  };
+
   const renderStory = ({ names, story: { photo, paragraphs = [] } = {} }) => {
     const frame = byId("couple-frame");
     const written = paragraphs.filter(Boolean);
@@ -522,6 +539,7 @@
       setText(element, element.dataset.text.split(".").reduce((value, key) => value?.[key], INVITATION));
     });
     renderHero(INVITATION);
+    renderCountdown(INVITATION);
     renderStory(INVITATION);
     renderEvents(INVITATION);
     renderVenue(INVITATION);
