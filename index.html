@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You're Invited to Our Wedding</title>
+  <meta name="description" content="Join us as we celebrate our wedding day.">
+  <meta property="og:title" content="You're Invited to Our Wedding">
+  <meta property="og:description" content="Join us as we celebrate our wedding day.">
+  <!-- Keeps your names, dates and venue out of search results. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbf7ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b98d3e' d='M16 28C6 20 3 15 3 10a6.5 6.5 0 0 1 13-1.5A6.5 6.5 0 0 1 29 10c0 5-3 10-13 18Z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cover" id="cover" hidden>
+    <div class="door door--left" aria-hidden="true"></div>
+    <div class="door door--right" aria-hidden="true"></div>
+    <span class="cover__light" id="cover-light"></span>
+    <button class="cover__open" id="cover-open" type="button"></button>
+    <button class="cover__animate" id="cover-animate" type="button">Open with animation</button>
+  </div>
+
+  <!-- data-enter names the animation an element plays when its slide opens, in page order. -->
+  <main class="deck" id="deck">
+    <section class="slide hero" tabindex="-1">
+      <div class="floral floral--top-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--bottom-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="slide__body">
+        <div class="slide__content">
+          <p class="eyebrow" data-text="opening" data-enter="rise"></p>
+          <h1 class="names">
+            <span data-text="names.0" data-enter="write"></span>
+            <span class="names__and" data-enter="appear">&amp;</span>
+            <span data-text="names.1" data-enter="write"></span>
+          </h1>
+          <p class="hero__message" data-text="message" data-enter="rise"></p>
+          <time class="date" id="wedding-date">
+            <span id="wedding-weekday" data-enter="from-right"></span>
+            <span class="date__day" id="wedding-day" data-enter="appear"></span>
+            <span id="wedding-month" data-enter="from-left"></span>
+          </time>
+          <p class="hero__place" data-text="place" data-enter="rise"></p>
+          <div class="actions" data-enter="rise">
+            <button class="button" type="button" data-rsvp>RSVP</button>
+            <button class="text-link" id="details-link" type="button" data-goto="details">View details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide story" id="story" tabindex="-1">
+      <div class="slide__body">
+        <div class="slide__content">
+          <div class="arch" id="couple-frame" data-enter="rise">
+            <div class="arch__window" data-enter="unveil">
+              <img class="photo__image" alt="">
+              <div class="photo__placeholder">
+                <span class="monogram" aria-hidden="true"></span>
+                <span class="photo__hint">Your photo here</span>
+                <span class="photo__file"></span>
+              </div>
+            </div>
+            <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+          </div>
+          <div class="story__text">
+            <h2 data-text="story.heading" data-enter="write"></h2>
+            <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+            <div id="story-paragraphs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide details" id="details" tabindex="-1">
+      <div class="slide__body">
+        <div class="slide__content">
+          <h2 data-text="eventsHeading" data-enter="write"></h2>
+          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <div class="cards" id="events"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide venue" id="venue" tabindex="-1">
+      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="slide__body">
+        <div class="slide__content">
+          <h2 data-text="venue.heading" data-enter="write"></h2>
+          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <p class="venue__name" data-text="venue.name" data-enter="rise"></p>
+          <p class="venue__address" data-text="venue.address" data-enter="rise"></p>
+          <a class="directions" id="venue-link" target="_blank" rel="noopener">
+            <span class="qr" id="venue-qr" data-enter="unfold"></span>
+            <span class="text-link" data-enter="rise">Scan or tap for directions</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide moments" id="gallery" tabindex="-1">
+      <div class="slide__body">
+        <div class="slide__content">
+          <h2 data-text="gallery.heading" data-enter="write"></h2>
+          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <div class="gallery" id="gallery-photos" data-enter="rise"></div>
+          <div class="gallery__controls" id="gallery-controls" data-enter="rise">
+            <button class="arrow" id="photo-previous" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+            <span id="gallery-count"></span>
+            <button class="arrow" id="photo-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide rsvp" id="rsvp" tabindex="-1">
+      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="slide__body">
+        <div class="slide__content">
+          <h2 data-text="rsvp.heading" data-enter="write"></h2>
+          <img class="divider" src="assets/floral-divider.svg" alt="" data-enter="unfold">
+          <p data-text="rsvp.message" data-enter="rise"></p>
+          <p class="rsvp__deadline" id="reply-by" data-enter="rise"></p>
+          <div class="actions" data-enter="rise">
+            <button class="button" type="button" data-rsvp>RSVP</button>
+          </div>
+          <p class="closing" data-text="closing" data-enter="rise"></p>
+          <p class="closing__names" id="closing-names" data-enter="write"></p>
+        </div>
+      </div>
+    </section>
+
+    <span class="edge"></span>
+    <span class="edge"></span>
+  </main>
+
+  <nav class="pager" id="pager" aria-label="Slides" hidden>
+    <button class="arrow" id="slide-previous" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg></button>
+    <div class="pager__dots" id="slide-dots"></div>
+    <button class="arrow" id="slide-next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="m6 10 6 6 6-6"/></svg></button>
+  </nav>
+
+  <dialog class="dialog" id="rsvp-dialog" aria-labelledby="rsvp-title">
+    <div class="dialog__body">
+      <button class="dialog__close" type="button" aria-label="Close" data-close>&times;</button>
+
+      <form id="rsvp-form">
+        <h2 id="rsvp-title" tabindex="-1" autofocus>RSVP</h2>
+        <label class="field">
+          Your name
+          <input name="name" autocomplete="name" pattern=".*\S.*" title="Please enter your name" required>
+        </label>
+        <fieldset class="field">
+          <legend>Will you be there?</legend>
+          <label class="choice"><input type="radio" name="attending" value="yes" required> Joyfully accept</label>
+          <label class="choice"><input type="radio" name="attending" value="no"> Regretfully decline</label>
+        </fieldset>
+        <label class="field" id="guests-field">
+          Number of guests, including you
+          <input name="guests" type="number" inputmode="numeric" min="1" value="1" required>
+        </label>
+        <label class="field">
+          A note for the couple (optional)
+          <textarea name="message" rows="2"></textarea>
+        </label>
+        <button class="button" type="submit" id="rsvp-submit"></button>
+      </form>
+
+      <div id="rsvp-next" hidden>
+        <h2 id="rsvp-next-title" tabindex="-1">One Last Step</h2>
+        <p id="rsvp-next-text"></p>
+        <p class="dialog__fallback">Nothing opened? <a id="rsvp-send">Try again</a> or contact us at <strong id="rsvp-contact"></strong>.</p>
+        <button class="button" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Both doors show this same full-width artwork, each revealing its own half. -->
+  <template id="door-template">
+    <div class="door__art">
+      <div class="floral floral--top-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--top-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--bottom-left"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="floral floral--bottom-right"><img src="assets/floral-corner.svg" alt=""></div>
+      <div class="medallion">
+        <div class="plate">
+          <span class="plate__heading"></span>
+          <span class="monogram"></span>
+          <span class="plate__hint"></span>
+        </div>
+        <img class="medallion__wreath" src="assets/floral-wreath.svg" alt="">
+      </div>
+    </div>
+  </template>
+
+  <template id="event-template">
+    <article class="card" data-enter="turn">
+      <h3 data-field="title"></h3>
+      <div class="card__when">
+        <p class="card__date" data-field="date"></p>
+        <p class="card__time" data-field="time"></p>
+      </div>
+      <p class="card__venue" data-field="venue"></p>
+      <p data-field="address"></p>
+      <p class="card__note" data-field="note"></p>
+      <a class="text-link" target="_blank" rel="noopener">View map</a>
+    </article>
+  </template>
+
+  <template id="photo-template">
+    <div class="photo">
+      <img class="photo__image" fetchpriority="low" alt="">
+      <div class="photo__placeholder">
+        <img class="divider" src="assets/floral-divider.svg" alt="">
+        <span class="photo__hint">Your photo here</span>
+        <span class="photo__file"></span>
+      </div>
+    </div>
+  </template>
+
+  <script src="assets/qrcode.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
