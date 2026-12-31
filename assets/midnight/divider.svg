@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 60"><defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#cfa95a"/><stop offset="0.5" stop-color="#f1d99a"/><stop offset="1" stop-color="#fff6da"/></linearGradient><radialGradient id="h"><stop stop-color="#ffeebf" stop-opacity=".55"/><stop offset="1" stop-color="#ffeebf" stop-opacity="0"/></radialGradient></defs><style>.l{fill:none;stroke:#d9bd7d;stroke-width:1}.t{fill:none;stroke:#d9bd7d;stroke-width:.7;opacity:.65}.s{fill:url(#g)}</style>
+<path class="l" d="M22 30H132M188 30H298"/>
+<circle cx="160" cy="30" r="29" fill="url(#h)"/>
+<path class="s" transform="translate(160 30)rotate(0)" d="M0 -21L2.4 -5.8L14.8 -14.8L5.8 -2.4L21 0L5.8 2.4L14.8 14.8L2.4 5.8L0 21L-2.4 5.8L-14.8 14.8L-5.8 2.4L-21 0L-5.8 -2.4L-14.8 -14.8L-2.4 -5.8Z"/>
+<path class="s" transform="translate(140 30)rotate(0)" d="M0 -6L0.7 -0.7L6 0L0.7 0.7L0 6L-0.7 0.7L-6 0L-0.7 -0.7Z"/>
+<path class="s" transform="translate(180 30)rotate(0)" d="M0 -6L0.7 -0.7L6 0L0.7 0.7L0 6L-0.7 0.7L-6 0L-0.7 -0.7Z"/>
+<path class="s" transform="translate(16 30)rotate(0)" d="M0 -7L0.8 -0.8L7 0L0.8 0.8L0 7L-0.8 0.8L-7 0L-0.8 -0.8Z"/>
+<path class="s" transform="translate(304 30)rotate(0)" d="M0 -7L0.8 -0.8L7 0L0.8 0.8L0 7L-0.8 0.8L-7 0L-0.8 -0.8Z"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 60"><defs><linearGradient id="p1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d9e2c6"/><stop offset="0.5" stop-color="#f4f7ec"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="p2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#cbd7b5"/><stop offset="0.5" stop-color="#ebf1df"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="p3" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#bccaa3"/><stop offset="0.5" stop-color="#e1e9d1"/><stop offset="1" stop-color="#fbfcf7"/></linearGradient><linearGradient id="p4" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a9ba8d"/><stop offset="0.5" stop-color="#d3deBf"/><stop offset="1" stop-color="#f2f6e9"/></linearGradient><linearGradient id="lf"><stop offset="0" stop-color="#5f7f59"/><stop offset="1" stop-color="#a3ba93"/></linearGradient><linearGradient id="lg"><stop offset="0" stop-color="#84a07b"/><stop offset="1" stop-color="#c5d5b6"/></linearGradient><g id="olive"><path fill="url(#lf)" stroke="#557350" stroke-width=".6" d="M0 0C8-9 27-11 43-1C28 8 9 8 0 0Z"/><path fill="none" stroke="#557350" stroke-width=".5" d="M3 0Q22-3 38-1"/></g><g id="round"><path fill="url(#lg)" stroke="#6f8e68" stroke-width=".6" d="M0 0C3-12 18-17 28-9C35-1 27 11 15 11C7 11 2 6 0 0Z"/><path fill="none" stroke="#6f8e68" stroke-width=".5" d="M2 0Q14 0 26-3"/></g><g id="broad"><path fill="url(#lf)" stroke="#557350" stroke-width=".6" d="M0 0C5-13 22-19 45-1C25 15 8 13 0 0Z"/><path fill="none" stroke="#557350" stroke-width=".5" d="M3 0Q22-2 40-1M14-1l6-7M24-1l6-6M14 0l7 6M24 0l6 5"/></g><g id="bud"><path class="petal" fill="url(#p2)" d="M0 2C-10-4-10-21 0-29C10-21 10-4 0 2Z"/><path class="petal" fill="url(#p1)" d="M0 2C-15-2-14-18-5-25C-3-15-1-8 0 2Z"/><path class="petal" fill="url(#p1)" d="M0 2C15-2 14-18 5-25C3-15 1-8 0 2Z"/><path fill="#5f7f59" stroke="#557350" stroke-width=".6" d="M-7 1C-5-6 5-6 7 1C3 6-3 6-7 1Z"/></g></defs><style>.stem{fill:none;stroke:#557350;stroke-width:1.4;stroke-linecap:round}.twig{fill:none;stroke:#90a681;stroke-width:.8;stroke-linecap:round}.berry{fill:#f4f7ea;stroke:#88a078;stroke-width:.9}.petal{stroke:#b3c3a0;stroke-width:.8;stroke-linejoin:round}.deep{stroke:#b3c3a0}.fold{fill:none;stroke:#7f9468;stroke-width:1.1;stroke-linecap:round}</style>
+<path class="stem" d="M160 30C130 22 96 38 52 28"/>
+<use href="#olive" transform="translate(150.9 28.3)rotate(-227.1)scale(0.52 0.52)"/>
+<use href="#olive" transform="translate(145.8 27.8)rotate(-135.2)scale(0.52 -0.52)"/>
+<use href="#olive" transform="translate(138.7 27.7)rotate(127.3)scale(0.52 0.52)"/>
+<use href="#olive" transform="translate(133.5 27.8)rotate(224.4)scale(0.52 -0.52)"/>
+<use href="#olive" transform="translate(126.1 28.3)rotate(127.4)scale(0.52 0.52)"/>
+<use href="#olive" transform="translate(120.6 28.8)rotate(212.8)scale(0.53 -0.53)"/>
+<use href="#olive" transform="translate(112.8 29.6)rotate(136)scale(0.47 0.47)"/>
+<use href="#olive" transform="translate(107 30.2)rotate(213.1)scale(0.49 -0.49)"/>
+<use href="#olive" transform="translate(98.8 30.8)rotate(131.1)scale(0.40 0.40)"/>
+<use href="#olive" transform="translate(92.7 31.2)rotate(215.6)scale(0.44 -0.44)"/>
+<use href="#olive" transform="translate(84.1 31.4)rotate(140.3)scale(0.41 0.41)"/>
+<use href="#olive" transform="translate(77.6 31.3)rotate(-139.2)scale(0.38 -0.38)"/>
+<use href="#olive" transform="translate(68.5 30.7)rotate(-225.6)scale(0.38 0.38)"/>
+<use href="#olive" transform="translate(61.7 29.8)rotate(-128.3)scale(0.38 -0.38)"/>
+<use href="#olive" transform="translate(52 28)rotate(-167.2)scale(0.31 0.31)"/>
+<path class="stem" d="M160 30C190 22 224 38 268 28"/>
+<use href="#olive" transform="translate(169.1 28.3)rotate(-60.2)scale(0.54 0.54)"/>
+<use href="#olive" transform="translate(174.2 27.8)rotate(50.2)scale(0.60 -0.60)"/>
+<use href="#olive" transform="translate(181.3 27.7)rotate(-51.4)scale(0.52 0.52)"/>
+<use href="#olive" transform="translate(186.5 27.8)rotate(53.3)scale(0.55 -0.55)"/>
+<use href="#olive" transform="translate(193.9 28.3)rotate(-45.8)scale(0.50 0.50)"/>
+<use href="#olive" transform="translate(199.4 28.8)rotate(47.8)scale(0.50 -0.50)"/>
+<use href="#olive" transform="translate(207.2 29.6)rotate(-33)scale(0.46 0.46)"/>
+<use href="#olive" transform="translate(213 30.2)rotate(48.7)scale(0.48 -0.48)"/>
+<use href="#olive" transform="translate(221.2 30.8)rotate(-46.7)scale(0.41 0.41)"/>
+<use href="#olive" transform="translate(227.3 31.2)rotate(45.7)scale(0.43 -0.43)"/>
+<use href="#olive" transform="translate(235.9 31.4)rotate(-52.9)scale(0.43 0.43)"/>
+<use href="#olive" transform="translate(242.4 31.3)rotate(44.6)scale(0.39 -0.39)"/>
+<use href="#olive" transform="translate(251.5 30.7)rotate(-49.4)scale(0.33 0.33)"/>
+<use href="#olive" transform="translate(258.3 29.8)rotate(37.6)scale(0.39 -0.39)"/>
+<use href="#olive" transform="translate(268 28)rotate(-12.8)scale(0.31 0.31)"/>
+<circle class="berry" cx="153" cy="30" r="3.2"/>
+<circle class="berry" cx="160" cy="30" r="3.2"/>
+<circle class="berry" cx="167" cy="30" r="3.2"/>
+</svg>

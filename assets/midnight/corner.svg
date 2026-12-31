@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420"><defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#cfa95a"/><stop offset="0.5" stop-color="#f1d99a"/><stop offset="1" stop-color="#fff6da"/></linearGradient><radialGradient id="h"><stop stop-color="#ffeebf" stop-opacity=".55"/><stop offset="1" stop-color="#ffeebf" stop-opacity="0"/></radialGradient></defs><style>.l{fill:none;stroke:#d9bd7d;stroke-width:1}.t{fill:none;stroke:#d9bd7d;stroke-width:.7;opacity:.65}.s{fill:url(#g)}</style>
+<path class="t" stroke-dasharray="1 5" stroke-linecap="round" d="M48 52L124 84L176 44L262 72L330 34"/>
+<path class="t" stroke-dasharray="1 5" stroke-linecap="round" d="M124 84L98 158L44 206L72 292L38 360"/>
+<circle cx="48" cy="52" r="39.9" fill="url(#h)"/>
+<path class="s" transform="translate(48 52)rotate(0)" d="M0 -21L2.4 -2.4L21 0L2.4 2.4L0 21L-2.4 2.4L-21 0L-2.4 -2.4Z"/>
+<circle cx="124" cy="84" r="51.3" fill="url(#h)"/>
+<path class="s" transform="translate(124 84)rotate(0)" d="M0 -27L3.1 -3.1L27 0L3.1 3.1L0 27L-3.1 3.1L-27 0L-3.1 -3.1Z"/>
+<path class="s" transform="translate(176 44)rotate(0)" d="M0 -12L1.4 -1.4L12 0L1.4 1.4L0 12L-1.4 1.4L-12 0L-1.4 -1.4Z"/>
+<circle cx="262" cy="72" r="32.3" fill="url(#h)"/>
+<path class="s" transform="translate(262 72)rotate(0)" d="M0 -17L1.9 -1.9L17 0L1.9 1.9L0 17L-1.9 1.9L-17 0L-1.9 -1.9Z"/>
+<path class="s" transform="translate(330 34)rotate(0)" d="M0 -11L1.2 -1.2L11 0L1.2 1.2L0 11L-1.2 1.2L-11 0L-1.2 -1.2Z"/>
+<circle cx="98" cy="158" r="28.5" fill="url(#h)"/>
+<path class="s" transform="translate(98 158)rotate(0)" d="M0 -15L1.7 -1.7L15 0L1.7 1.7L0 15L-1.7 1.7L-15 0L-1.7 -1.7Z"/>
+<path class="s" transform="translate(44 206)rotate(0)" d="M0 -12L1.4 -1.4L12 0L1.4 1.4L0 12L-1.4 1.4L-12 0L-1.4 -1.4Z"/>
+<path class="s" transform="translate(72 292)rotate(0)" d="M0 -14L1.6 -1.6L14 0L1.6 1.6L0 14L-1.6 1.6L-14 0L-1.6 -1.6Z"/>
+<path class="s" transform="translate(38 360)rotate(0)" d="M0 -9L1 -1L9 0L1 1L0 9L-1 1L-9 0L-1 -1Z"/>
+<circle class="s" cx="22.7" cy="29.5" r="1.6" opacity="0.71"/>
+<circle class="s" cx="24.1" cy="40.2" r="1.8" opacity="0.73"/>
+<circle class="s" cx="123.2" cy="61.2" r="0.7" opacity="0.65"/>
+<circle class="s" cx="164.7" cy="39.7" r="1.8" opacity="0.58"/>
+<circle class="s" cx="45.6" cy="18.1" r="2.1" opacity="0.86"/>
+<circle class="s" cx="189.9" cy="260.6" r="0.7" opacity="0.63"/>
+<circle class="s" cx="126.8" cy="41.1" r="2" opacity="0.65"/>
+<circle class="s" cx="19.2" cy="29.1" r="0.9" opacity="0.96"/>
+<circle class="s" cx="78.6" cy="89" r="1.2" opacity="0.72"/>
+<circle class="s" cx="35.8" cy="16.7" r="1.9" opacity="0.58"/>
+<circle class="s" cx="246.5" cy="103.7" r="2.1" opacity="0.94"/>
+<circle class="s" cx="107.7" cy="230.1" r="1.5" opacity="0.85"/>
+<circle class="s" cx="21.8" cy="21.3" r="1.9" opacity="0.56"/>
+<circle class="s" cx="89.9" cy="336.9" r="1.3" opacity="0.65"/>
+<circle class="s" cx="93.9" cy="71.3" r="2.1" opacity="0.66"/>
+<circle class="s" cx="14.8" cy="14.2" r="1.7" opacity="1.00"/>
+<circle class="s" cx="96.6" cy="94.6" r="1.5" opacity="0.86"/>
+<circle class="s" cx="31.3" cy="37.8" r="1.5" opacity="0.79"/>
+<circle class="s" cx="33.7" cy="20.4" r="1.2" opacity="0.96"/>
+<circle class="s" cx="51.8" cy="64.1" r="1.1" opacity="0.51"/>
+<circle class="s" cx="15.2" cy="17.5" r="1.8" opacity="0.66"/>
+<circle class="s" cx="115.2" cy="185.3" r="2" opacity="0.98"/>
+<circle class="s" cx="21" cy="96.1" r="2" opacity="0.77"/>
+<circle class="s" cx="234.4" cy="228.7" r="1.2" opacity="0.59"/>
+<circle class="s" cx="303.8" cy="104.3" r="0.8" opacity="0.89"/>
+<circle class="s" cx="191.9" cy="183.6" r="1.9" opacity="0.48"/>
+<circle class="s" cx="47.6" cy="31.7" r="1.3" opacity="0.54"/>
+<circle class="s" cx="17.5" cy="16.1" r="2" opacity="0.99"/>
+<circle class="s" cx="182.1" cy="172.2" r="1.1" opacity="0.98"/>
+<circle class="s" cx="70.3" cy="128.2" r="0.7" opacity="0.57"/>
+<circle class="s" cx="113.9" cy="277.2" r="1.9" opacity="0.78"/>
+<circle class="s" cx="69.3" cy="83.9" r="1.9" opacity="0.62"/>
+<circle class="s" cx="131" cy="72.7" r="1.8" opacity="0.46"/>
+<circle class="s" cx="41" cy="212" r="0.7" opacity="0.78"/>
+<circle class="s" cx="64" cy="186.7" r="1.5" opacity="0.59"/>
+<circle class="s" cx="24.5" cy="95.3" r="2" opacity="0.52"/>
+<circle class="s" cx="20.8" cy="15.4" r="0.7" opacity="0.70"/>
+<circle class="s" cx="17.5" cy="27.1" r="1.6" opacity="0.52"/>
+<circle class="s" cx="128.3" cy="81.6" r="1.4" opacity="0.57"/>
+<circle class="s" cx="31" cy="19.9" r="1.2" opacity="0.84"/>
+<circle class="s" cx="150.3" cy="32.6" r="1.7" opacity="0.93"/>
+<circle class="s" cx="102.8" cy="243.4" r="0.7" opacity="0.71"/>
+<circle class="s" cx="15.4" cy="17.2" r="0.9" opacity="0.84"/>
+<circle class="s" cx="31.7" cy="46.2" r="1.1" opacity="0.47"/>
+<circle class="s" cx="80.5" cy="51.4" r="2" opacity="0.61"/>
+<circle class="s" cx="91.5" cy="103.3" r="2" opacity="0.50"/>
+<circle class="s" cx="125.8" cy="128.5" r="1.7" opacity="0.98"/>
+<circle class="s" cx="38.9" cy="59.6" r="1.4" opacity="0.76"/>
+<circle class="s" cx="15.2" cy="17.3" r="2.1" opacity="0.65"/>
+<circle class="s" cx="18.3" cy="68" r="0.9" opacity="0.49"/>
+<circle class="s" cx="15.5" cy="18.2" r="1.8" opacity="0.70"/>
+<circle class="s" cx="182.4" cy="30.6" r="1.6" opacity="0.69"/>
+<circle class="s" cx="114.4" cy="86.7" r="1.3" opacity="0.57"/>
+<circle class="s" cx="15.7" cy="15.4" r="1" opacity="0.84"/>
+<circle class="s" cx="135" cy="255" r="1.3" opacity="0.58"/>
+<circle class="s" cx="68.1" cy="66.1" r="1.6" opacity="0.98"/>
+<circle class="s" cx="18.2" cy="18" r="1.4" opacity="0.84"/>
+<circle class="s" cx="131.3" cy="303.1" r="1.6" opacity="0.87"/>
+<circle class="s" cx="65.4" cy="198.4" r="1.7" opacity="0.83"/>
+<circle class="s" cx="20.6" cy="48.2" r="1.2" opacity="0.79"/>
+<circle class="s" cx="47.3" cy="285.9" r="2.1" opacity="0.45"/>
+<circle class="s" cx="59.8" cy="40" r="1.2" opacity="0.53"/>
+<circle class="s" cx="150.6" cy="39.4" r="1.1" opacity="0.97"/>
+<circle class="s" cx="184.4" cy="167" r="0.9" opacity="0.98"/>
+</svg>

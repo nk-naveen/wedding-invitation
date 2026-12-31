@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#cfa95a"/><stop offset="0.5" stop-color="#f1d99a"/><stop offset="1" stop-color="#fff6da"/></linearGradient><radialGradient id="h"><stop stop-color="#ffeebf" stop-opacity=".55"/><stop offset="1" stop-color="#ffeebf" stop-opacity="0"/></radialGradient></defs><style>.l{fill:none;stroke:#d9bd7d;stroke-width:1}.t{fill:none;stroke:#d9bd7d;stroke-width:.7;opacity:.65}.s{fill:url(#g)}</style>
+<path class="l" d="M24 12H96M108 24V96M96 108H24M12 96V24"/>
+<path class="s" transform="translate(12 12)" d="M0-11L1.6-1.6L11 0L1.6 1.6L0 11L-1.6 1.6L-11 0L-1.6-1.6Z"/>
+<path class="s" transform="translate(12 108)" d="M0-11L1.6-1.6L11 0L1.6 1.6L0 11L-1.6 1.6L-11 0L-1.6-1.6Z"/>
+<path class="s" transform="translate(108 12)" d="M0-11L1.6-1.6L11 0L1.6 1.6L0 11L-1.6 1.6L-11 0L-1.6-1.6Z"/>
+<path class="s" transform="translate(108 108)" d="M0-11L1.6-1.6L11 0L1.6 1.6L0 11L-1.6 1.6L-11 0L-1.6-1.6Z"/>
+</svg>
