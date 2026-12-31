@@ -15,7 +15,7 @@
 const INVITATION = {
   // Choose a design: "gold", "royal", "rose", "midnight" or "green".
   // Open designs.html to see them all side by side.
-  theme: "royal",
+  theme: "rose",
 
   names: ["Shruti", "Datta"],
   date: "2027-05-17",
