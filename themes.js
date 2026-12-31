@@ -1,3 +1,5 @@
+/* Wedding invitation designed by Naveen Kumar (instagram.com/naveen_k_24). */
+
 /*
   The five designs. Each one's artwork is in assets/<name>, its colours and
   layout are in themes.css, and the way it opens and changes slides is here.

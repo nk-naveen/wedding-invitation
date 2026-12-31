@@ -1,3 +1,5 @@
+/* Wedding invitation designed by Naveen Kumar (instagram.com/naveen_k_24). */
+
 /*
   Every design except "gold", which is in styles.css. Each one starts with its
   colours and fonts, followed by its own shapes and layout.
@@ -691,8 +693,12 @@
   text-align: left;
 }
 
-[data-theme="green"] :is(.hero, .rsvp) :is(h2, .divider, .closing__names, .hero__message, .date) {
+[data-theme="green"] :is(.hero, .rsvp) :is(h2, .divider, .closing__names, .credit, .hero__message, .date) {
   margin-inline: 0 auto;
+}
+
+[data-theme="green"] .credit {
+  padding-inline: 0;
 }
 
 [data-theme="green"] :is(.hero, .rsvp) .actions {

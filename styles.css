@@ -1,3 +1,5 @@
+/* Wedding invitation designed by Naveen Kumar (instagram.com/naveen_k_24). */
+
 /* Colours and fonts of the "gold" design. The other designs change them in themes.css. */
 :root {
   --page: #fbf7ee;
@@ -864,6 +866,25 @@ h3 {
   margin-inline: auto;
   color: var(--accent);
   font: 400 calc(var(--name-scale) * clamp(1.875rem, 6svh, 2.75rem)) / 1.3 var(--display);
+}
+
+/* The designer's signature, kept small so it never competes with the couple's names. */
+.credit {
+  display: block;
+  width: fit-content;
+  margin: calc(var(--space) * 1.6) auto 0;
+  padding: 0.3rem 0.5rem;
+  color: inherit;
+  font-size: 0.9375rem;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.credit[href] {
+  text-decoration: underline 1px var(--line);
+  text-underline-offset: 0.3em;
 }
 
 /* RSVP form */

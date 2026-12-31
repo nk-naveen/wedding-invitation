@@ -1,3 +1,5 @@
+/* Wedding invitation designed by Naveen Kumar (instagram.com/naveen_k_24). */
+
 (() => {
   const root = document.documentElement;
   const byId = (id) => document.getElementById(id);
@@ -430,6 +432,13 @@
     });
   };
 
+  const renderCredit = ({ credit: { text, link } = {} }) => {
+    setText(byId("credit"), text);
+    if (link) {
+      byId("credit").href = link;
+    }
+  };
+
   const setUpRsvp = ({ names, rsvp = {} }) => {
     const dialog = byId("rsvp-dialog");
     const form = byId("rsvp-form");
@@ -544,6 +553,7 @@
     renderEvents(INVITATION);
     renderVenue(INVITATION);
     renderGallery(INVITATION);
+    renderCredit(INVITATION);
     setUpRsvp(INVITATION);
     setUpGallery();
     setUpCover(INVITATION, setUpSlides());

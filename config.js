@@ -1,4 +1,6 @@
 /*
+  Wedding invitation designed by Naveen Kumar (instagram.com/naveen_k_24).
+
   This is the only file you need to edit.
   Save it, then refresh index.html in your browser to see the change.
 
@@ -15,7 +17,7 @@
 const INVITATION = {
   // Choose a design: "gold", "royal", "rose", "midnight" or "green".
   // Open designs.html to see them all side by side.
-  theme: "midnight",
+  theme: "gold",
 
   names: ["Shruti", "Datta"],
   date: "2027-05-17",
@@ -115,4 +117,11 @@ const INVITATION = {
   },
 
   closing: "With love, and see you soon",
+
+  // Your signature: a small line at the bottom of the last slide. Tapping it
+  // opens the link, which must start with https://. Set text to "" to hide it.
+  credit: {
+    text: "Designed by Naveen Kumar",
+    link: "https://www.instagram.com/naveen_k_24/",
+  },
 };
